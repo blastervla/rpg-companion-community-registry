@@ -3765,5 +3765,25 @@
     "github_repo": "Angelltws/DnD-Beyond-Drops-May-Nov",
     "repo_url": "https://Angelltws.github.io/DnD-Beyond-Drops-May-Nov/",
     "has_system": false
+  },
+  {
+    "name": "The-last-lantern",
+    "description": "monster hunter feats and weapons from homebrew guides and original sources",
+    "tags": [
+      "5e",
+      "homebrew",
+      "5e2024",
+      "monsters",
+      "feats",
+      "monster-hunter"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "lordoffrenzy7-eng/The-last-lantern",
+    "repo_url": "https://lordoffrenzy7-eng.github.io/The-last-lantern/",
+    "has_system": false
   }
 ]
