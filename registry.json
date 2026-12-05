@@ -1958,5 +1958,23 @@
     "github_repo": "EF0-coder/Ruined-Background",
     "repo_url": "https://EF0-coder.github.io/Ruined-Background/",
     "has_system": false
+  },
+  {
+    "name": "cyberpunk-cybernetics-feats",
+    "description": "a few feats based on some of the most popular cyberware from Cyberpunk the game and anime.",
+    "tags": [
+      "5e",
+      "cyberpunk",
+      "homebrew",
+      "feats"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "ASHEROTHRILEFERD/cyberpunk-cybernetics-feats",
+    "repo_url": "https://ASHEROTHRILEFERD.github.io/cyberpunk-cybernetics-feats/",
+    "has_system": false
   }
 ]
