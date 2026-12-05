@@ -3801,5 +3801,23 @@
     "github_repo": "AlecRiot/Jujutsu-Croydon",
     "repo_url": "https://AlecRiot.github.io/Jujutsu-Croydon/",
     "has_system": false
+  },
+  {
+    "name": "cyberpunk-cybernetics-feats",
+    "description": "a few feats based on some of the most popular cyberware from Cyberpunk the game and anime.",
+    "tags": [
+      "5e",
+      "cyberpunk",
+      "homebrew",
+      "feats"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "ASHEROTHRILEFERD/cyberpunk-cybernetics-feats",
+    "repo_url": "https://ASHEROTHRILEFERD.github.io/cyberpunk-cybernetics-feats/",
+    "has_system": false
   }
 ]
