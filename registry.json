@@ -3819,5 +3819,20 @@
     "github_repo": "ASHEROTHRILEFERD/cyberpunk-cybernetics-feats",
     "repo_url": "https://ASHEROTHRILEFERD.github.io/cyberpunk-cybernetics-feats/",
     "has_system": false
+  },
+  {
+    "name": "Cervenia-Classes-and-SubClasses",
+    "description": "Cervenia Classes and SubClasses",
+    "tags": [
+      "Cervenia"
+    ],
+    "origin": "official",
+    "systems": [
+      "Cervenia"
+    ],
+    "stars": 0,
+    "github_repo": "RedneckIngenuity/Cervenia-Classes-and-SubClasses",
+    "repo_url": "https://RedneckIngenuity.github.io/Cervenia-Classes-and-SubClasses/",
+    "has_system": false
   }
 ]
