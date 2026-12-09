@@ -3819,5 +3819,16 @@
     "github_repo": "ASHEROTHRILEFERD/cyberpunk-cybernetics-feats",
     "repo_url": "https://ASHEROTHRILEFERD.github.io/cyberpunk-cybernetics-feats/",
     "has_system": false
+  },
+  {
+    "name": "Dnd-to-the-Past",
+    "description": "",
+    "tags": [
+      "homebrew"
+    ],
+    "stars": 0,
+    "github_repo": "jwilson2324/Dnd-to-the-Past",
+    "repo_url": "https://jwilson2324.github.io/Dnd-to-the-Past/",
+    "has_system": false
   }
 ]
