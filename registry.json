@@ -3744,5 +3744,22 @@
     "github_repo": "Braindead78/Northlands-world-book-Feats",
     "repo_url": "https://Braindead78.github.io/Northlands-world-book-Feats/",
     "has_system": false
+  },
+  {
+    "name": "Eberron-and-valda-feats-",
+    "description": "feats from Exploring Eberron, valda player pack 2 and Frontiers of Eberron quickstone",
+    "tags": [
+      "5e2024",
+      "eberron",
+      "feats"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Eberron-and-valda-feats-",
+    "repo_url": "https://Braindead78.github.io/Eberron-and-valda-feats-/",
+    "has_system": false
   }
 ]
