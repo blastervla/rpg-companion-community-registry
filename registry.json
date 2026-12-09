@@ -3765,5 +3765,25 @@
     "github_repo": "Angelltws/DnD-Beyond-Drops-May-Nov",
     "repo_url": "https://Angelltws.github.io/DnD-Beyond-Drops-May-Nov/",
     "has_system": false
+  },
+  {
+    "name": "DnD-Beyond-Drops-Dec-26",
+    "description": "Includes 1 subclass 3 spells 3 items 4 monsters",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "monsters",
+      "items",
+      "spells",
+      "drops"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Angelltws/DnD-Beyond-Drops-Dec-26",
+    "repo_url": "https://Angelltws.github.io/DnD-Beyond-Drops-Dec-26/",
+    "has_system": false
   }
 ]
