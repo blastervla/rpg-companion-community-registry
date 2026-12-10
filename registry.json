@@ -3856,5 +3856,24 @@
     "github_repo": "Angelltws/DnD-Beyond-Drops-Dec-26",
     "repo_url": "https://Angelltws.github.io/DnD-Beyond-Drops-Dec-26/",
     "has_system": false
+  },
+  {
+    "name": "Blihtspack",
+    "description": "oath of the hunt paladin",
+    "tags": [
+      "5e",
+      "blihts",
+      "fantasy",
+      "homebrew",
+      "class"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "wilsonwilwork-ops/Blihtspack",
+    "repo_url": "https://wilsonwilwork-ops.github.io/Blihtspack/",
+    "has_system": false
   }
 ]
