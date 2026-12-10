@@ -70,7 +70,7 @@
     ],
     "repo_url": "https://toothy-nineveth.github.io/5e2024HROF",
     "github_repo": "Toothy-Nineveth/5e2024HROF",
-    "stars": 4
+    "stars": 5
   },
   {
     "name": "5e-backup",
@@ -361,7 +361,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "DMRocketMaster/Eberron-forge-of-the-artificer",
     "repo_url": "https://DMRocketMaster.github.io/Eberron-forge-of-the-artificer/",
     "has_system": false
@@ -2837,7 +2837,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "DMRocketMaster/astarions-book-of-hungers",
     "repo_url": "https://DMRocketMaster.github.io/astarions-book-of-hungers/",
     "has_system": false
@@ -2853,7 +2853,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "DMRocketMaster/lorwyn-first-light",
     "repo_url": "https://DMRocketMaster.github.io/lorwyn-first-light/",
     "has_system": false
@@ -2886,7 +2886,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "DMRocketMaster/Ravenloft-the-Horrors-Within",
     "repo_url": "https://DMRocketMaster.github.io/Ravenloft-the-Horrors-Within/",
     "has_system": false
@@ -3062,7 +3062,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "capocchiad-del/Arcana-Unleashed-Deadfall-bestiary",
     "repo_url": "https://capocchiad-del.github.io/Arcana-Unleashed-Deadfall-bestiary/",
     "has_system": false
@@ -3403,7 +3403,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "jlarson5459/Arcana-Unleashed-Backgrounds-and-Feats",
     "repo_url": "https://jlarson5459.github.io/Arcana-Unleashed-Backgrounds-and-Feats/",
     "has_system": false
@@ -3420,7 +3420,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "jlarson5459/Arcana-Unleashed-Subclasses",
     "repo_url": "https://jlarson5459.github.io/Arcana-Unleashed-Subclasses/",
     "has_system": false
@@ -3653,7 +3653,7 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 1,
     "github_repo": "jlarson5459/Arcana-Unleashed-Spells",
     "repo_url": "https://jlarson5459.github.io/Arcana-Unleashed-Spells/",
     "has_system": false
@@ -3761,9 +3761,80 @@
     "systems": [
       "5e2024"
     ],
-    "stars": 0,
+    "stars": 2,
     "github_repo": "Angelltws/DnD-Beyond-Drops-May-Nov",
     "repo_url": "https://Angelltws.github.io/DnD-Beyond-Drops-May-Nov/",
+    "has_system": false
+  },
+  {
+    "name": "The-last-lantern",
+    "description": "monster hunter feats and weapons from homebrew guides and original sources",
+    "tags": [
+      "5e",
+      "homebrew",
+      "monsters",
+      "feats",
+      "monster-hunter"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "lordoffrenzy7-eng/The-last-lantern",
+    "repo_url": "https://lordoffrenzy7-eng.github.io/The-last-lantern/",
+    "has_system": false
+  },
+  {
+    "name": "Jujutsu-Croydon",
+    "description": "JJC Content Pack V1.",
+    "tags": [
+      "5e",
+      "homebrew",
+      "class"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "AlecRiot/Jujutsu-Croydon",
+    "repo_url": "https://AlecRiot.github.io/Jujutsu-Croydon/",
+    "has_system": false
+  },
+  {
+    "name": "cyberpunk-cybernetics-feats",
+    "description": "a few feats based on some of the most popular cyberware from Cyberpunk the game and anime.",
+    "tags": [
+      "5e",
+      "cyberpunk",
+      "homebrew",
+      "feats"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "ASHEROTHRILEFERD/cyberpunk-cybernetics-feats",
+    "repo_url": "https://ASHEROTHRILEFERD.github.io/cyberpunk-cybernetics-feats/",
+    "has_system": false
+  },
+  {
+    "name": "Eberron-and-valda-feats-",
+    "description": "feats from Exploring Eberron, valda player pack 2 and Frontiers of Eberron quickstone",
+    "tags": [
+      "5e2024",
+      "eberron",
+      "feats"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Eberron-and-valda-feats-",
+    "repo_url": "https://Braindead78.github.io/Eberron-and-valda-feats-/",
     "has_system": false
   },
   {
