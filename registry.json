@@ -3875,5 +3875,20 @@
     "github_repo": "wilsonwilwork-ops/Blihtspack",
     "repo_url": "https://wilsonwilwork-ops.github.io/Blihtspack/",
     "has_system": false
+  },
+  {
+    "name": "ComandoEstelar-",
+    "description": "Prueba de importación de personaje ",
+    "tags": [
+      "5e"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "Intumbable1/ComandoEstelar-",
+    "repo_url": "https://Intumbable1.github.io/ComandoEstelar-/",
+    "has_system": false
   }
 ]
