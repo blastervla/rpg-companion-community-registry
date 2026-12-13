@@ -1971,5 +1971,23 @@
     "github_repo": "CMD4Fun/Teenage-Mutant-Ninja-Turtles-Monster-Selections",
     "repo_url": "https://CMD4Fun.github.io/Teenage-Mutant-Ninja-Turtles-Monster-Selections/",
     "has_system": false
+  },
+  {
+    "name": "Amonket-Inspired-Items",
+    "description": "Items that round out Amonket's world! For example, the Cartouches talked about in Plane Shift Amonket, now with stats!",
+    "tags": [
+      "5e",
+      "egypt",
+      "psa",
+      "magic"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "CMD4Fun/Amonket-Inspired-Items",
+    "repo_url": "https://CMD4Fun.github.io/Amonket-Inspired-Items/",
+    "has_system": false
   }
 ]
