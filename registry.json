@@ -3066,5 +3066,24 @@
     "github_repo": "capocchiad-del/Arcana-Unleashed-Deadfall-bestiary",
     "repo_url": "https://capocchiad-del.github.io/Arcana-Unleashed-Deadfall-bestiary/",
     "has_system": false
+  },
+  {
+    "name": "Elminster-Aumar-NPC-",
+    "description": "My homebrew stats for the Sage of Shadowdale, Elminster Aumar",
+    "tags": [
+      "5e2024",
+      "5e",
+      "monsters",
+      "forgotten-realms",
+      "wizard"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "capocchiad-del/Elminster-Aumar-NPC-",
+    "repo_url": "https://capocchiad-del.github.io/Elminster-Aumar-NPC-/",
+    "has_system": false
   }
 ]
