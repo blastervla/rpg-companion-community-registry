@@ -3890,5 +3890,20 @@
     "github_repo": "Intumbable1/ComandoEstelar-",
     "repo_url": "https://Intumbable1.github.io/ComandoEstelar-/",
     "has_system": false
+  },
+  {
+    "name": "Avatar-Clases",
+    "description": "5 clases basadas en la saga de AVATAR",
+    "tags": [
+      "5e"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "Intumbable1/Avatar-Clases",
+    "repo_url": "https://Intumbable1.github.io/Avatar-Clases/",
+    "has_system": false
   }
 ]
