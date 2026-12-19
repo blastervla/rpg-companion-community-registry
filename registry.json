@@ -3926,5 +3926,21 @@
     "github_repo": "capocchiad-del/Elminster-Aumar-NPC-",
     "repo_url": "https://capocchiad-del.github.io/Elminster-Aumar-NPC-/",
     "has_system": false
+  },
+  {
+    "name": "DMG-Spell-Points",
+    "description": "This is the Variant rule for Casters other than Warlock. Its essentially mana points. it increases flexibility while increasing complexity.",
+    "tags": [
+      "5e",
+      "dmg"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/DMG-Spell-Points",
+    "repo_url": "https://WaMXXVII.github.io/DMG-Spell-Points/",
+    "has_system": false
   }
 ]
