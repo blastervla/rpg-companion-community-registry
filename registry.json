@@ -3926,5 +3926,23 @@
     "github_repo": "capocchiad-del/Elminster-Aumar-NPC-",
     "repo_url": "https://capocchiad-del.github.io/Elminster-Aumar-NPC-/",
     "has_system": false
+  },
+  {
+    "name": "Szass-Tam",
+    "description": "My Revisited version of Szass Tam from Arcana Unleashed Deadfall",
+    "tags": [
+      "5e2024",
+      "forgotten-realms",
+      "monsters",
+      "npc"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "capocchiad-del/Szass-Tam",
+    "repo_url": "https://capocchiad-del.github.io/Szass-Tam/",
+    "has_system": false
   }
 ]
