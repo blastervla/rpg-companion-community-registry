@@ -3942,5 +3942,23 @@
     "github_repo": "WaMXXVII/DMG-Spell-Points",
     "repo_url": "https://WaMXXVII.github.io/DMG-Spell-Points/",
     "has_system": false
+  },
+  {
+    "name": "Szass-Tam",
+    "description": "My Revisited version of Szass Tam from Arcana Unleashed Deadfall",
+    "tags": [
+      "5e2024",
+      "forgotten-realms",
+      "monsters",
+      "npc"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "capocchiad-del/Szass-Tam",
+    "repo_url": "https://capocchiad-del.github.io/Szass-Tam/",
+    "has_system": false
   }
 ]
