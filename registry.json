@@ -3630,11 +3630,13 @@
     "name": "Cervenia-Weapons",
     "description": "Weapons for Cervenia Campaign",
     "tags": [
-      "5e2024"
+      "5e2024",
+      "Cervenia"
     ],
     "origin": "homebrew",
     "systems": [
-      "5e2024"
+      "5e2024",
+      "Cervenia"
     ],
     "stars": 0,
     "github_repo": "Cervenia/Cervenia-Weapons",
