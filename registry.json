@@ -3960,5 +3960,21 @@
     "github_repo": "capocchiad-del/Szass-Tam",
     "repo_url": "https://capocchiad-del.github.io/Szass-Tam/",
     "has_system": false
+  },
+  {
+    "name": "shattered-soul-sorcery",
+    "description": "a Sorcery subclass that uses an overflow of mana in the soul of a sorcerer",
+    "tags": [
+      "5e2024",
+      "5e"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "buffalo-byte/shattered-soul-sorcery",
+    "repo_url": "https://buffalo-byte.github.io/shattered-soul-sorcery/",
+    "has_system": false
   }
 ]
