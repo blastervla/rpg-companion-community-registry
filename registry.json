@@ -3838,6 +3838,145 @@
     "has_system": false
   },
   {
+    "name": "DnD-Beyond-Drops-Dec-26",
+    "description": "Includes 1 subclass 3 spells 3 items 4 monsters",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "monsters",
+      "items",
+      "spells",
+      "drops"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 1,
+    "github_repo": "Angelltws/DnD-Beyond-Drops-Dec-26",
+    "repo_url": "https://Angelltws.github.io/DnD-Beyond-Drops-Dec-26/",
+    "has_system": false
+  },
+  {
+    "name": "Blihtspack",
+    "description": "oath of the hunt paladin",
+    "tags": [
+      "5e",
+      "blihts",
+      "fantasy",
+      "homebrew",
+      "class"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "wilsonwilwork-ops/Blihtspack",
+    "repo_url": "https://wilsonwilwork-ops.github.io/Blihtspack/",
+    "has_system": false
+  },
+  {
+    "name": "Amonket-Inspired-Items",
+    "description": "Items that round out Amonket's world! For example, the Cartouches talked about in Plane Shift Amonket, now with stats!",
+    "tags": [
+      "5e",
+      "egypt",
+      "psa",
+      "magic"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "CMD4Fun/Amonket-Inspired-Items",
+    "repo_url": "https://CMD4Fun.github.io/Amonket-Inspired-Items/",
+    "has_system": false
+  },
+  {
+    "name": "Avatar-Clases",
+    "description": "5 clases basadas en la saga de AVATAR",
+    "tags": [
+      "5e"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "Intumbable1/Avatar-Clases",
+    "repo_url": "https://Intumbable1.github.io/Avatar-Clases/",
+    "has_system": false
+  },
+  {
+    "name": "Elminster-Aumar-NPC-",
+    "description": "My homebrew stats for the Sage of Shadowdale, Elminster Aumar",
+    "tags": [
+      "5e2024",
+      "monsters",
+      "forgotten-realms",
+      "wizard"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "capocchiad-del/Elminster-Aumar-NPC-",
+    "repo_url": "https://capocchiad-del.github.io/Elminster-Aumar-NPC-/",
+    "has_system": false
+  },
+  {
+    "name": "DMG-Spell-Points",
+    "description": "This is the Variant rule for Casters other than Warlock. Its essentially mana points. it increases flexibility while increasing complexity.",
+    "tags": [
+      "5e",
+      "dmg"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/DMG-Spell-Points",
+    "repo_url": "https://WaMXXVII.github.io/DMG-Spell-Points/",
+    "has_system": false
+  },
+  {
+    "name": "Szass-Tam",
+    "description": "My Revisited version of Szass Tam from Arcana Unleashed Deadfall",
+    "tags": [
+      "5e2024",
+      "forgotten-realms",
+      "monsters",
+      "npc"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "capocchiad-del/Szass-Tam",
+    "repo_url": "https://capocchiad-del.github.io/Szass-Tam/",
+    "has_system": false
+  },
+  {
+    "name": "shattered-soul-sorcery",
+    "description": "a Sorcery subclass that uses an overflow of mana in the soul of a sorcerer",
+    "tags": [
+      "5e2024"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "buffalo-byte/shattered-soul-sorcery",
+    "repo_url": "https://buffalo-byte.github.io/shattered-soul-sorcery/",
+    "has_system": false
+  },
+  {
     "name": "pugilist-Class-",
     "description": "some subclasses update and the hound stat",
     "tags": [
@@ -3846,7 +3985,7 @@
       "monsters",
       "pugilist"
     ],
-    "origin": "official",
+    "origin": "published",
     "systems": [
       "5e2024"
     ],
