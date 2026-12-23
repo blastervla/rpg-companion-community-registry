@@ -4198,5 +4198,22 @@
     "github_repo": "Braindead78/Fighter-Subclasses-",
     "repo_url": "https://Braindead78.github.io/Fighter-Subclasses-/",
     "has_system": false
+  },
+  {
+    "name": "Jeage-Class-",
+    "description": "Class from steinhardt guide to the eldritch Hunt (this one is complete and has all subclasses and features)",
+    "tags": [
+      "5e2024",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "class"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Jeage-Class-",
+    "repo_url": "https://Braindead78.github.io/Jeage-Class-/",
+    "has_system": false
   }
 ]
