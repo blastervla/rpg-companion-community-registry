@@ -4261,5 +4261,31 @@
     "github_repo": "Braindead78/Paladin-Subclasses-",
     "repo_url": "https://Braindead78.github.io/Paladin-Subclasses-/",
     "has_system": false
+  },
+  {
+    "name": "Ranger-Subclasses-",
+    "description": "Subclasses From Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-player-pack-2",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "the-field-guide-to-flora-dragons",
+      "dr-dhrolin's-dictionary-of-dinosaurs"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Ranger-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Ranger-Subclasses-/",
+    "has_system": false
   }
 ]
