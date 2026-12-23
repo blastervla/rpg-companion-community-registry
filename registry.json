@@ -3942,5 +3942,22 @@
     "github_repo": "WaMXXVII/DMG-Spell-Points",
     "repo_url": "https://WaMXXVII.github.io/DMG-Spell-Points/",
     "has_system": false
+  },
+  {
+    "name": "Bone-Wizard-s-Spells",
+    "description": "These are made by the YouTuber Bone Wizard (check out his channel).",
+    "tags": [
+      "5e",
+      "spells",
+      "bone-wizard"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/Bone-Wizard-s-Spells",
+    "repo_url": "https://WaMXXVII.github.io/Bone-Wizard-s-Spells/",
+    "has_system": false
   }
 ]
