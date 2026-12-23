@@ -3977,12 +3977,82 @@
     "has_system": false
   },
   {
+    "name": "pugilist-Class-",
+    "description": "some subclasses update and the hound stat",
+    "tags": [
+      "5e2024",
+      "class",
+      "monsters",
+      "pugilist"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/pugilist-Class-",
+    "repo_url": "https://Braindead78.github.io/pugilist-Class-/",
+    "has_system": false
+  },
+  {
+    "name": "Exploring-Eberron-",
+    "description": "Subclasses and Some Spells",
+    "tags": [
+      "5e2024",
+      "eberron",
+      "spells",
+      "subclass"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Exploring-Eberron-",
+    "repo_url": "https://Braindead78.github.io/Exploring-Eberron-/",
+    "has_system": false
+  },
+   {
+    "name": "Bone-Wizard-s-Spells",
+    "description": "These are made by the YouTuber Bone Wizard (check out his channel).",
+    "tags": [
+      "5e",
+      "spells",
+      "bone-wizard"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/Bone-Wizard-s-Spells",
+    "repo_url": "https://WaMXXVII.github.io/Bone-Wizard-s-Spells/",
+    "has_system": false
+  },
+  {
+    "name": "Dungeon-Dad-5e-Conversions",
+    "description": "These are just a few of the YouTuber Dungeon Dad's (check out his channel) monsters, converted from older editions into 5e.",
+    "tags": [
+      "5e",
+      "monsters",
+      "dungeon-dad"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/Dungeon-Dad-5e-Conversions",
+    "repo_url": "https://WaMXXVII.github.io/Dungeon-Dad-5e-Conversions/",
+    "has_system": false
+  },
+  {
     "name": "5e-Player-Repo",
     "description": "Focused list of player options. iirc the only things I've added is a 'Winged' feat available to several races, the Soul Knife weapon for the Soul Knife Rogue, and a Gambeson light armour based on historical reference. I was tired of endless scrolling.",
     "tags": [
       "5e"
     ],
-    "origin": "official",
+    "origin": "homebrew",
     "systems": [
       "5e"
     ],
