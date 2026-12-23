@@ -4215,5 +4215,28 @@
     "github_repo": "Braindead78/Jeage-Class-",
     "repo_url": "https://Braindead78.github.io/Jeage-Class-/",
     "has_system": false
+  },
+  {
+    "name": "Monk-Subclasses-",
+    "description": "Subclasses From Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "exploring-eberron",
+      "grim-hollow-player's-guide-2024",
+      "the-griffon-saddlebag-book-1",
+      "the-crooked-moon-player-options"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Monk-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Monk-Subclasses-/",
+    "has_system": false
   }
 ]
