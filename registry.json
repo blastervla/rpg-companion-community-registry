@@ -4100,5 +4100,30 @@
     "github_repo": "Braindead78/Barbarian-Subclasses-",
     "repo_url": "https://Braindead78.github.io/Barbarian-Subclasses-/",
     "has_system": false
+  },
+  {
+    "name": "Bard-Subclasses-",
+    "description": "subclasses From Partner contents and third parties ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "northlands-worldbook",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "frontiers-of-eberron-quickstone",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-player-pack-2",
+      "cthulhu-by-torchlight",
+      "the-griffon-saddlebag-book-1",
+      "exploring-eberron"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Bard-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Bard-Subclasses-/",
+    "has_system": false
   }
 ]
