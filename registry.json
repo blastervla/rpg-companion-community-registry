@@ -4102,6 +4102,266 @@
     "has_system": false
   },
   {
+    "name": "Bard-Subclasses-",
+    "description": "subclasses From Partner contents and third parties ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "northlands-worldbook",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "frontiers-of-eberron-quickstone",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-player-pack-2",
+      "cthulhu-by-torchlight",
+      "the-griffon-saddlebag-book-1",
+      "exploring-eberron"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Bard-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Bard-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Cleric-Subclasses-and-spells",
+    "description": "some subclasses and spells from Partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "frontiers-of-eberron-quickstone",
+      "exploring-eberron",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "cthulhu-by-torchlight",
+      "valda's-player-pack-2"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Cleric-Subclasses-and-spells",
+    "repo_url": "https://Braindead78.github.io/Cleric-Subclasses-and-spells/",
+    "has_system": false
+  },
+  {
+    "name": "Sorcorer-Subclasses-and-Some-Spells",
+    "description": "Subclasses from partner Contents with some spells beside them",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "the-crooked-moon-player-options",
+      "valda's-player-pack-2",
+      "grim-hollow-player's-guide-2024",
+      "arcana-unleashed",
+      "the-griffon-saddlebag-book-1",
+      "cthulhu-by-torchlight",
+      "frontiers-of-eberron-quickstone",
+      "northlands-worldbook"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Sorcorer-Subclasses-and-Some-Spells",
+    "repo_url": "https://Braindead78.github.io/Sorcorer-Subclasses-and-Some-Spells/",
+    "has_system": false
+  },
+  {
+    "name": "Fighter-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "northlands-worldbook",
+      "dr-drholin's-dictionary-of-dinosaurs"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Fighter-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Fighter-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Jeage-Class-",
+    "description": "Class from steinhardt guide to the eldritch Hunt (this one is complete and has all subclasses and features)",
+    "tags": [
+      "5e2024",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "class"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Jeage-Class-",
+    "repo_url": "https://Braindead78.github.io/Jeage-Class-/",
+    "has_system": false
+  },
+  {
+    "name": "Monk-Subclasses-",
+    "description": "Subclasses From Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "exploring-eberron",
+      "grim-hollow-player's-guide-2024",
+      "the-griffon-saddlebag-book-1",
+      "the-crooked-moon-player-options"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Monk-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Monk-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Paladin-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "northlands-worldbook"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Paladin-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Paladin-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Ranger-Subclasses-",
+    "description": "Subclasses From Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-player-pack-2",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "the-field-guide-to-flora-dragons",
+      "dr-dhrolin's-dictionary-of-dinosaurs"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Ranger-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Ranger-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Rogue-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "obojima-tales-from-yamaton"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Rogue-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Rogue-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Warlock-subclasses-and-invocations",
+    "description": "Subclasses, Spells and Invocations from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "spells",
+      "subclass",
+      "invocations",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "northlands-worldbook",
+      "obojima-tales-from-yamaton",
+      "the-field-guide-to-flora-dragons"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Warlock-subclasses-and-invocations",
+    "repo_url": "https://Braindead78.github.io/Warlock-subclasses-and-invocations/",
+    "has_system": false
+  },
+  {
+    "name": "Wizard-Subclass-",
+    "description": "Subclasses from Other Sources ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Wizard-Subclass-",
+    "repo_url": "https://Braindead78.github.io/Wizard-Subclass-/",
+    "has_system": false
+  },
+  {
     "name": "Homebrew-Races",
     "description": "These are my homebrew races. I would love some advice on balance.",
     "tags": [
