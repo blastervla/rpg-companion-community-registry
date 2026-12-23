@@ -4287,5 +4287,28 @@
     "github_repo": "Braindead78/Ranger-Subclasses-",
     "repo_url": "https://Braindead78.github.io/Ranger-Subclasses-/",
     "has_system": false
+  },
+  {
+    "name": "Rogue-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "obojima-tales-from-yamaton"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Rogue-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Rogue-Subclasses-/",
+    "has_system": false
   }
 ]
