@@ -4047,6 +4047,61 @@
     "has_system": false
   },
   {
+    "name": "5e-Player-Repo",
+    "description": "Focused list of player options. iirc the only things I've added is a 'Winged' feat available to several races, the Soul Knife weapon for the Soul Knife Rogue, and a Gambeson light armour based on historical reference. I was tired of endless scrolling.",
+    "tags": [
+      "5e"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "residentgraviturgywizard/5e-Player-Repo",
+    "repo_url": "https://residentgraviturgywizard.github.io/5e-Player-Repo/",
+    "has_system": false
+  },
+  {
+    "name": "Gunslinger-new-class-",
+    "description": "class with the subclasses ",
+    "tags": [
+      "5e2024",
+      "class"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Gunslinger-new-class-",
+    "repo_url": "https://Braindead78.github.io/Gunslinger-new-class-/",
+    "has_system": false
+  },
+  {
+    "name": "Barbarian-Subclasses-",
+    "description": "Subclasses from Partner contents and third parties",
+    "tags": [
+      "5e2024",
+      "grim-hollow-player's-guide-2024",
+      "subclass",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "northlands-worldbook",
+      "the-crooked-moon-player-options",
+      "valda's-spire-of-secrets-player-pack-1",
+      "cthulhu-by-torchlight",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Barbarian-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Barbarian-Subclasses-/",
+    "has_system": false
+  },
+  {
     "name": "Homebrew-Races",
     "description": "These are my homebrew races. I would love some advice on balance.",
     "tags": [
