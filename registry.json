@@ -4045,5 +4045,20 @@
     "github_repo": "WaMXXVII/Dungeon-Dad-5e-Conversions",
     "repo_url": "https://WaMXXVII.github.io/Dungeon-Dad-5e-Conversions/",
     "has_system": false
+  },
+  {
+    "name": "5e-Player-Repo",
+    "description": "Focused list of player options. iirc the only things I've added is a 'Winged' feat available to several races, the Soul Knife weapon for the Soul Knife Rogue, and a Gambeson light armour based on historical reference. I was tired of endless scrolling.",
+    "tags": [
+      "5e"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "residentgraviturgywizard/5e-Player-Repo",
+    "repo_url": "https://residentgraviturgywizard.github.io/5e-Player-Repo/",
+    "has_system": false
   }
 ]
