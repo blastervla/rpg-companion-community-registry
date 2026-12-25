@@ -4377,5 +4377,22 @@
     "github_repo": "WaMXXVII/Homebrew-Races",
     "repo_url": "https://WaMXXVII.github.io/Homebrew-Races/",
     "has_system": false
+  },
+  {
+    "name": "Drizzt-Do-Urden-NPC",
+    "description": "My homebrew version of Drizzt with 5.5 rules",
+    "tags": [
+      "5e2024",
+      "monsters",
+      "forgotten-realms"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "capocchiad-del/Drizzt-Do-Urden-NPC",
+    "repo_url": "https://capocchiad-del.github.io/Drizzt-Do-Urden-NPC/",
+    "has_system": false
   }
 ]
