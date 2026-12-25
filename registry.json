@@ -3962,6 +3962,423 @@
     "has_system": false
   },
   {
+    "name": "shattered-soul-sorcery",
+    "description": "a Sorcery subclass that uses an overflow of mana in the soul of a sorcerer",
+    "tags": [
+      "5e2024"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "buffalo-byte/shattered-soul-sorcery",
+    "repo_url": "https://buffalo-byte.github.io/shattered-soul-sorcery/",
+    "has_system": false
+  },
+  {
+    "name": "pugilist-Class-",
+    "description": "some subclasses update and the hound stat",
+    "tags": [
+      "5e2024",
+      "class",
+      "monsters",
+      "pugilist"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/pugilist-Class-",
+    "repo_url": "https://Braindead78.github.io/pugilist-Class-/",
+    "has_system": false
+  },
+  {
+    "name": "Exploring-Eberron-",
+    "description": "Subclasses and Some Spells",
+    "tags": [
+      "5e2024",
+      "eberron",
+      "spells",
+      "subclass"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Exploring-Eberron-",
+    "repo_url": "https://Braindead78.github.io/Exploring-Eberron-/",
+    "has_system": false
+  },
+  {
+    "name": "Bone-Wizard-s-Spells",
+    "description": "These are made by the YouTuber Bone Wizard (check out his channel).",
+    "tags": [
+      "5e",
+      "spells",
+      "bone-wizard"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/Bone-Wizard-s-Spells",
+    "repo_url": "https://WaMXXVII.github.io/Bone-Wizard-s-Spells/",
+    "has_system": false
+  },
+  {
+    "name": "Dungeon-Dad-5e-Conversions",
+    "description": "These are just a few of the YouTuber Dungeon Dad's (check out his channel) monsters, converted from older editions into 5e.",
+    "tags": [
+      "5e",
+      "monsters",
+      "dungeon-dad"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/Dungeon-Dad-5e-Conversions",
+    "repo_url": "https://WaMXXVII.github.io/Dungeon-Dad-5e-Conversions/",
+    "has_system": false
+  },
+  {
+    "name": "5e-Player-Repo",
+    "description": "Focused list of player options. iirc the only things I've added is a 'Winged' feat available to several races, the Soul Knife weapon for the Soul Knife Rogue, and a Gambeson light armour based on historical reference. I was tired of endless scrolling.",
+    "tags": [
+      "5e"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 1,
+    "github_repo": "residentgraviturgywizard/5e-Player-Repo",
+    "repo_url": "https://residentgraviturgywizard.github.io/5e-Player-Repo/",
+    "has_system": false
+  },
+  {
+    "name": "Gunslinger-new-class-",
+    "description": "class with the subclasses ",
+    "tags": [
+      "5e2024",
+      "class"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Gunslinger-new-class-",
+    "repo_url": "https://Braindead78.github.io/Gunslinger-new-class-/",
+    "has_system": false
+  },
+  {
+    "name": "Barbarian-Subclasses-",
+    "description": "Subclasses from Partner contents and third parties",
+    "tags": [
+      "5e2024",
+      "grim-hollow-player's-guide-2024",
+      "subclass",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "northlands-worldbook",
+      "the-crooked-moon-player-options",
+      "valda's-spire-of-secrets-player-pack-1",
+      "cthulhu-by-torchlight",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1"
+    ],
+    "origin": "published",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Barbarian-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Barbarian-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Bard-Subclasses-",
+    "description": "subclasses From Partner contents and third parties ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "northlands-worldbook",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "frontiers-of-eberron-quickstone",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-player-pack-2",
+      "cthulhu-by-torchlight",
+      "the-griffon-saddlebag-book-1",
+      "exploring-eberron"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Bard-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Bard-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Cleric-Subclasses-and-spells",
+    "description": "some subclasses and spells from Partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "frontiers-of-eberron-quickstone",
+      "exploring-eberron",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "cthulhu-by-torchlight",
+      "valda's-player-pack-2"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Cleric-Subclasses-and-spells",
+    "repo_url": "https://Braindead78.github.io/Cleric-Subclasses-and-spells/",
+    "has_system": false
+  },
+  {
+    "name": "Sorcorer-Subclasses-and-Some-Spells",
+    "description": "Subclasses from partner Contents with some spells beside them",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "the-crooked-moon-player-options",
+      "valda's-player-pack-2",
+      "grim-hollow-player's-guide-2024",
+      "arcana-unleashed",
+      "the-griffon-saddlebag-book-1",
+      "cthulhu-by-torchlight",
+      "frontiers-of-eberron-quickstone",
+      "northlands-worldbook"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Sorcorer-Subclasses-and-Some-Spells",
+    "repo_url": "https://Braindead78.github.io/Sorcorer-Subclasses-and-Some-Spells/",
+    "has_system": false
+  },
+  {
+    "name": "Fighter-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "northlands-worldbook",
+      "dr-drholin's-dictionary-of-dinosaurs"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Fighter-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Fighter-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Jeage-Class-",
+    "description": "Class from steinhardt guide to the eldritch Hunt (this one is complete and has all subclasses and features)",
+    "tags": [
+      "5e2024",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "class"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Jeage-Class-",
+    "repo_url": "https://Braindead78.github.io/Jeage-Class-/",
+    "has_system": false
+  },
+  {
+    "name": "Monk-Subclasses-",
+    "description": "Subclasses From Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "exploring-eberron",
+      "grim-hollow-player's-guide-2024",
+      "the-griffon-saddlebag-book-1",
+      "the-crooked-moon-player-options"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Monk-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Monk-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Paladin-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-spire-of-secrets-player-pack-1",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "northlands-worldbook"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Paladin-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Paladin-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Ranger-Subclasses-",
+    "description": "Subclasses From Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "spells",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda's-player-pack-2",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "the-field-guide-to-flora-dragons",
+      "dr-dhrolin's-dictionary-of-dinosaurs"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Ranger-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Ranger-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Rogue-Subclasses-",
+    "description": "Subclasses from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "obojima-tales-from-yamaton"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Rogue-Subclasses-",
+    "repo_url": "https://Braindead78.github.io/Rogue-Subclasses-/",
+    "has_system": false
+  },
+  {
+    "name": "Warlock-subclasses-and-invocations",
+    "description": "Subclasses, Spells and Invocations from Third parties and partner Contents ",
+    "tags": [
+      "5e2024",
+      "spells",
+      "subclass",
+      "invocations",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "frontiers-of-eberron-quickstone",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options",
+      "northlands-worldbook",
+      "obojima-tales-from-yamaton",
+      "the-field-guide-to-flora-dragons"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Warlock-subclasses-and-invocations",
+    "repo_url": "https://Braindead78.github.io/Warlock-subclasses-and-invocations/",
+    "has_system": false
+  },
+  {
+    "name": "Wizard-Subclass-",
+    "description": "Subclasses from Other Sources ",
+    "tags": [
+      "5e2024",
+      "subclass",
+      "cthulhu-by-torchlight",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "valda-player-pack-2",
+      "the-griffon-saddlebag-book-1",
+      "grim-hollow-player's-guide-2024",
+      "the-crooked-moon-player-options"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Wizard-Subclass-",
+    "repo_url": "https://Braindead78.github.io/Wizard-Subclass-/",
+    "has_system": false
+  },
+  {
+    "name": "Homebrew-Races",
+    "description": "These are my homebrew races. I would love some advice on balance.",
+    "tags": [
+      "5e",
+      "race",
+      "homebrew"
+    ],
+    "origin": "homebrew",
+    "systems": [
+      "5e"
+    ],
+    "stars": 0,
+    "github_repo": "WaMXXVII/Homebrew-Races",
+    "repo_url": "https://WaMXXVII.github.io/Homebrew-Races/",
+    "has_system": false
+  },
+  {
     "name": "Drizzt-Do-Urden-NPC",
     "description": "My homebrew version of Drizzt with 5.5 rules",
     "tags": [
