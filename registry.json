@@ -4464,5 +4464,25 @@
     "github_repo": "Braindead78/Cthulhu-By-Torchlight-",
     "repo_url": "https://Braindead78.github.io/Cthulhu-By-Torchlight-/",
     "has_system": false
+  },
+  {
+    "name": "Steinhardt-Guide-to-The-eldritch-Hunt-",
+    "description": "feats and some spells-monsters and weapons ",
+    "tags": [
+      "5e2024",
+      "feats",
+      "steinhardt-guide-to-the-eldritch-hunt",
+      "spells",
+      "weapons",
+      "monsters"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Steinhardt-Guide-to-The-eldritch-Hunt-",
+    "repo_url": "https://Braindead78.github.io/Steinhardt-Guide-to-The-eldritch-Hunt-/",
+    "has_system": false
   }
 ]
