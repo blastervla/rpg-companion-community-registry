@@ -4501,5 +4501,22 @@
     "github_repo": "Braindead78/The-field-guide-to-the-Floral-dragons-",
     "repo_url": "https://Braindead78.github.io/The-field-guide-to-the-Floral-dragons-/",
     "has_system": false
+  },
+  {
+    "name": "Dr-Dhrolin-s-Dictionary-of-Dinausurs",
+    "description": "Feats from Dr dhrolin book",
+    "tags": [
+      "5e2024",
+      "dr-dhrolin's-dictionary-of-dinosaurs",
+      "feats"
+    ],
+    "origin": "official",
+    "systems": [
+      "5e2024"
+    ],
+    "stars": 0,
+    "github_repo": "Braindead78/Dr-Dhrolin-s-Dictionary-of-Dinausurs",
+    "repo_url": "https://Braindead78.github.io/Dr-Dhrolin-s-Dictionary-of-Dinausurs/",
+    "has_system": false
   }
 ]
